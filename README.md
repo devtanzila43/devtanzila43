@@ -1,5 +1,4 @@
-<img src="https://media.licdn.com/dms/image/v2/D5616AQEV8qQHy760Lg/profile-displaybackgroundimage-shrink_200_800/B56Zo0Ul6lI4AU-/0/1761814406561?e=1764201600&v=beta&t=FEwtgGp4trdy4laHASFdGJqQNQDdzKsgxFsatGfRGu4">
-
+<img src="https://media.licdn.com/dms/image/v2/D5616AQEV8qQHy760Lg/profile-displaybackgroundimage-shrink_200_800/B56Zo0Ul6lI4AU-/0/1761814406561?e=1766016000&v=beta&t=D8VtWXlGDY5LI6GNrV1mQT8DMTR3_8PpfKEhk9YsBic">
 <h3 align="center">Professional Web Designer Developer & WordPress Specialist | Helping Businesses Build Modern, SEO-Friendly Websites | Turning Creative Ideas into Powerful Digital Experiences.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=devtanzila43&label=Profile%20views&color=0e75b6&style=flat" alt="devtanzila43" /> </p>
