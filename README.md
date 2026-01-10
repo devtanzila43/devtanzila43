@@ -1,4 +1,4 @@
-<img src="https://media.licdn.com/dms/image/v2/D5616AQEV8qQHy760Lg/profile-displaybackgroundimage-shrink_200_800/B56Zo0Ul6lI4AU-/0/1761814406561?e=1766016000&v=beta&t=D8VtWXlGDY5LI6GNrV1mQT8DMTR3_8PpfKEhk9YsBic">
+<img src="[https://media.licdn.com/dms/image/v2/D5616AQEV8qQHy760Lg/profile-displaybackgroundimage-shrink_200_800/B56Zo0Ul6lI4AU-/0/1761814406561?e=1766016000&v=beta&t=D8VtWXlGDY5LI6GNrV1mQT8DMTR3_8PpfKEhk9YsBic](https://media.licdn.com/dms/image/v2/D5616AQEV8qQHy760Lg/profile-displaybackgroundimage-shrink_350_1400/B56Zo0Ul6lI4AY-/0/1761814406561?e=1769644800&v=beta&t=uoRN-HU1Moso3NKvYZUlw84EIPEFVoowiRkqSa5xotU)">
 <h3 align="center">Professional Web Designer Developer & WordPress Specialist | Helping Businesses Build Modern, SEO-Friendly Websites | Turning Creative Ideas into Powerful Digital Experiences.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=devtanzila43&label=Profile%20views&color=0e75b6&style=flat" alt="devtanzila43" /> </p>
@@ -19,8 +19,8 @@
 
 - 📫 How to reach me **devtanzila@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1VuWPsaVMCDqjfOh0Q8jUZgA9bl68F8pP/view?usp=sharing](https://drive.google.com/file/d/1VuWPsaVMCDqjfOh0Q8jUZgA9bl68F8pP/view?usp=sharing)
-
+- 📄 Know about my experiences [[https://drive.google.com/file/d/1VuWPsaVMCDqjfOh0Q8jUZgA9bl68F8pP/view?usp=sharing](https://drive.google.com/file/d/1VuWPsaVMCDqjfOh0Q8jUZgA9bl68F8pP/view?usp=sharing)
+](https://drive.google.com/file/d/1lFpiBQL8k75Xwu0byN4olManDHQDOH4D/view?usp=sharing)
 - ⚡ Fun fact **Learning**
 
 <h3 align="left">Connect with me:</h3>
