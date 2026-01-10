@@ -19,8 +19,8 @@
 
 - 📫 How to reach me **devtanzila@gmail.com**
 
-- 📄 Know about my experiences [[https://drive.google.com/file/d/1VuWPsaVMCDqjfOh0Q8jUZgA9bl68F8pP/view?usp=sharing](https://drive.google.com/file/d/1VuWPsaVMCDqjfOh0Q8jUZgA9bl68F8pP/view?usp=sharing)
-](https://drive.google.com/file/d/1lFpiBQL8k75Xwu0byN4olManDHQDOH4D/view?usp=sharing)
+- 📄 Know about my experiences [(https://drive.google.com/file/d/1lFpiBQL8k75Xwu0byN4olManDHQDOH4D/view?usp=sharing)]
+- 
 - ⚡ Fun fact **Learning**
 
 <h3 align="left">Connect with me:</h3>
